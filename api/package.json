@@ -1,0 +1,21 @@
+{
+    "name": "api",
+    "projectType": "application",
+    "sourceRoot": "apps/api",
+    "targets": {
+      "serve": {
+        "executor": "nx:run-commands",
+        "options": {
+          "command": "php artisan serve",
+          "cwd": "apps/api"
+        }
+      },
+      "migrate": {
+        "executor": "nx:run-commands",
+        "options": {
+          "command": "php artisan migrate",
+          "cwd": "apps/api"
+        }
+      }
+    }
+  }
